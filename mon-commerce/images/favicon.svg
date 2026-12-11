@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    
+    <linearGradient id="goldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6E29B" />
+      <stop offset="30%" stop-color="#D4AF37" />
+      <stop offset="55%" stop-color="#FFF0B3" />
+      <stop offset="80%" stop-color="#AA7C11" />
+      <stop offset="100%" stop-color="#E5C158" />
+    </linearGradient>
+
+    
+    <filter id="dropShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="2" dy="5" stdDeviation="4" flood-color="#05101A" flood-opacity="0.7" />
+    </filter>
+  </defs>
+
+  <g filter="url(#dropShadow)">
+    
+    
+    <g transform="translate(0, 10)">
+      
+      <path d="M 295 110 L 315 110 L 315 190 C 335 192, 355 198, 370 192 C 360 205, 330 205, 310 196 L 295 196 L 295 192 L 302 192 L 302 114 L 295 114 Z" fill="url(#goldGradient)" />
+      
+      
+      <text x="323" y="185" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="88" fill="url(#goldGradient)">P</text>
+      
+      
+      <text x="373" y="185" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="88" fill="url(#goldGradient)">M</text>
+
+      
+      <path d="M 465 92 
+               C 452 135, 430 175, 405 205 
+               C 385 225, 345 225, 345 235 
+               C 345 243, 395 243, 425 225 
+               C 455 208, 470 185, 505 182 
+               C 535 180, 530 155, 520 135 
+               C 513 120, 518 105, 525 92" fill="none" stroke="url(#goldGradient)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
+
+      
+      <path d="M 485 152 
+               C 502 145, 505 128, 498 112" fill="none" stroke="url(#goldGradient)" stroke-width="4.5" stroke-linecap="round" />
+    </g>
+
+    
+    <text x="400" y="340" text-anchor="middle" font-family="Georgia, &#39;Times New Roman&#39;, serif" font-size="76" font-weight="500" letter-spacing="-0.5" fill="url(#goldGradient)">
+      Le pied moulé
+    </text>
+
+    
+    <text x="400" y="382" text-anchor="middle" font-family="&#39;Helvetica Neue&#39;, Arial, sans-serif" font-size="21" font-weight="400" letter-spacing="4.5" fill="url(#goldGradient)">
+      SHAUSSEUR DE LUXE
+    </text>
+    
+  </g>
+</svg>
